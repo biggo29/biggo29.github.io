@@ -12,10 +12,10 @@
   },
 
   "text": {
-    "eyebrow":  "LEAD SOFTWARE ENGINEER  |  DHAKA, BANGLADESH",
+    "eyebrow":  "SOFTWARE DEVELOPER  |  DHAKA, BANGLADESH",
     "name":     "Shoaib Shahriar",
     "role":     ".NET  |  Azure  |  Microservices  |  Clean Architecture",
-    "awards":   "WSIS Award 2021   |   8+ Years Experience   |   30+ Microservices",
+    "awards":   "CBVMP · WSIS 2021   |   Since 2017   |   30+ Microservices",
     "url":      "biggo29.github.io",
     "tags":     [ ".NET", "C#", "ASP.NET Core", "CQRS", "Azure", "Microservices" ]
   },

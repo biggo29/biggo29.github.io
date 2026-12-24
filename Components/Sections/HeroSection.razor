@@ -23,7 +23,7 @@
 
         <!-- ── Left: identity & CTAs ───────────────────────── -->
         <div class="hero-left">
-            <p class="hero-eyebrow">Lead Software Engineer · Dhaka, Bangladesh</p>
+            <p class="hero-eyebrow">Software Developer (.NET and SharePoint) · Dhaka, Bangladesh</p>
 
             <h1 class="hero-name">Shoaib Shahriar</h1>
 
@@ -31,19 +31,19 @@
                 aria-label provides the full text for screen readers immediately.
                 The visible text is typed in progressively by startTypewriter().
             -->
-            <p class="hero-role" aria-label="Backend Architect · .NET · Microservices · Azure">
+            <p class="hero-role" aria-label="Backend Engineering · .NET · Microservices · Azure">
                 <span class="hero-role-typed" @ref="_roleTypedRef"></span><span class="hero-role-cursor" aria-hidden="true"></span>
             </p>
 
             <p class="hero-statement">
-                I design scalable backend systems, distributed microservices, and enterprise APIs
-                using .NET, Azure, and modern architecture practices.
+                I build .NET services and bilingual SharePoint workflows for Deloitte Canada through Paralucent.
+                Previously, I led the backend team behind eSpares, serving 15,000+ daily users.
             </p>
 
             <div class="hero-chips">
-                <MetricChip Icon="bolt"   Text="8+ Years Experience" />
+                <MetricChip Icon="bolt"   Text="@($"{PortfolioData.CareerYears}+ Years Experience")" />
                 <MetricChip Icon="link"   Text="30+ Microservices" />
-                <MetricChip Icon="trophy" Text="WSIS Award 2021" />
+                <MetricChip Icon="trophy" Text="CBVMP · WSIS 2021" />
                 <MetricChip Icon="users"  Text="Technical Leadership" />
             </div>
 
@@ -129,7 +129,7 @@
             await JS.InvokeVoidAsync(
                 "startTypewriter",
                 _roleTypedRef,
-                "Backend Architect · .NET · Microservices · Azure",
+                "Backend Engineering · .NET · Microservices · Azure",
                 40,
                 820);
 
