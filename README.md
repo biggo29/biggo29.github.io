@@ -10,7 +10,7 @@
 
 # About Me
 
-I began my software engineering career in January 2017. I design scalable **backend services, RESTful APIs, and distributed event-driven systems**. I work remotely from Bangladesh as an independent contractor for Deloitte Canada via Paralucent. At Echologyx, I led the eSpares backend team. During my time on the product, monthly revenue grew from under £500,000 to over £1 million.
+Backend Software Engineer with 9+ years of experience designing and architecting scalable **backend services, RESTful APIs, and distributed event-driven systems**. Currently working as a Software Developer (.NET / SharePoint) at **Paralucent** on a Deloitte engagement, contributing to enterprise-grade applications in a production support and enhancement model. Prior to this, served as Lead Software Engineer at EchoLogyx Ltd., powering high-traffic UK eCommerce platforms with C#, ASP.NET Core, and Azure Cloud. Expertise in Microservices, CQRS, Clean Architecture, Dependency Injection, and Test-Driven Development (TDD), delivering high-quality solutions with 99%+ test coverage.
 
 Strong background in API architecture, performance optimization, asynchronous programming, and secure backend development (RBAC, GDPR). Actively leveraging **Agentic AI coding workflows** using GitHub Copilot, Claude, ChatGPT, and Gemini to enhance developer productivity, code quality, and delivery speed.
 
@@ -95,13 +95,13 @@ Proven leadership in guiding cross-functional teams, conducting code reviews, an
 
 # Highlights
 
-- Since January 2017, designing **scalable backend services and RESTful APIs** for enterprise platforms
-- Currently **Software Developer (.NET and SharePoint)** for Deloitte Canada via Paralucent (independent contractor)
+- 9+ years designing **scalable backend services and RESTful APIs** for enterprise platforms
+- Currently **Software Developer (.NET / SharePoint)** at Paralucent (Client: Deloitte)
 - Former **Lead Software Engineer at EchoLogyx Ltd.** (Client: Connect Distribution Services / ScrewfixSpares, Kingfisher PLC)
 - Architected and delivered **30+ microservices** supporting 15,000+ daily users and £1M+ monthly sales
 - Expert in **CQRS, Clean Architecture, Event-Driven systems**, and **Async Programming**
 - **99%+ test coverage** using TDD (XUnit, MSpec), achieving near-zero production defects
-- Contributed to the **WSIS Award 2021** winner — Central Biometric Verification Monitoring Platform (CBVMP) for BTRC
+- **WSIS Award 2021** winner — Central Biometric Verification Monitoring Platform (CBVMP) for BTRC
 - Leveraging **AI-assisted development** (GitHub Copilot, ChatGPT, Claude, Gemini) for accelerated delivery
 - Strong in **secure API design** (JWT, OAuth2, RBAC) and **GDPR compliance**
 - Led teams, mentored engineers, implemented **CI/CD pipelines** and **observability solutions** (ELK Stack)
@@ -112,12 +112,23 @@ Proven leadership in guiding cross-functional teams, conducting code reviews, an
 # Professional Experience
 
 ## **Software Developer (.NET / SharePoint)** | _May 2026 - Present_
-**Deloitte Canada via Paralucent** · Independent contractor working remotely from Bangladesh
+**Paralucent**  
+_Client: Deloitte (Contract)_
 
-- Built English and French email digests for a public-sector procurement team using SharePoint Online and Azure Logic Apps.
-- Traced .NET application issues across APIs and SQL Server, documented root causes and verified fixes with regression tests.
-- Coordinated QA checks for SharePoint lists, permissions and workflows, and wrote handover guides for second-line support.
-- Use Dynatrace and Azure Application Insights for application monitoring.
+- Investigating and resolving production issues through log analysis, API tracing, and database debugging
+- Developing and maintaining ASP.NET Core Web APIs and backend services
+- Supporting SharePoint Online solutions, including list-based workflows and integrations
+- Building and maintaining system integrations across internal and third-party platforms
+- Collaborating with cross-functional teams (BA, QA, support) to deliver stable and high-quality releases
+- Leveraging AI-assisted development tools (GitHub Copilot, ChatGPT) to improve productivity and code quality
+
+## **Career Break — Health & Well-being** | _Oct 2025 - Apr 2026_
+**Personal**
+
+- Focused on recovery and family responsibilities
+- Completed professional development through LinkedIn Learning (SAP ERP fundamentals, AI-assisted development, and related topics)
+- Strengthened skills in backend architecture, microservices, and modern engineering practices
+- Prepared for international opportunities and explored remote roles
 
 ## **Lead Software Engineer** | _Aug 2024 - Sep 2025_
 **EchoLogyx Ltd., Dhaka, Bangladesh**  
@@ -245,7 +256,31 @@ ACM-ICPC Dhaka Regional Contests (2014, 2015, 2016)
 
 # Recommendations
 
-[Read recommendations on LinkedIn](https://www.linkedin.com/in/biggo29/details/recommendations/)
+> A selection of LinkedIn recommendations from colleagues and managers.
+
+**Simon Parry** — _Lead Developer, Bunzl UK and Ireland_ | Former Team Lead @ EchoLogyx | ScrewfixSpares
+
+> "I had the pleasure of working with Shoaib as the C# Team Lead for Screwfix Spares, his ability to follow instructions diligently while being eager to embrace new technologies truly stood out. Shoaib has excellent communication skills which made collaboration seamless, and his approachable nature made him not only easy to work with but also a fantastic member of the team. Shoaib has exceptional technical skills and commendable professionalism."
+
+---
+
+**Moinul Islam** — _Head of Software Development & Implementation, Synesis IT PLC_ | Former Team Lead @ Synesis IT PLC
+
+> "Shoaib Shahriar was a brilliant person to work with. Loyal, insightful, and independent. He had the vision to see the benefits and the passion to turn that into a competitive advantage for Synesis IT. Ambitious and independent expert. He denotes a lot of analytical capability and willingness for both his personal & professional development."
+
+---
+
+**Mohammad Atiqur Rahman** — _Senior Manager, Epyllion Group_ | Former Team Member @ EchoLogyx | ScrewfixSpares
+
+> "Shoaib's collaborative nature, problem-solving mindset, and mentorship qualities make him an outstanding team player and a dependable leader. I've personally learned a great deal from his ability to analyze complex systems and deliver robust, scalable solutions. Any team would benefit greatly from his presence."
+
+---
+
+**Tom Hodgson** — _CRO & UX Lead, EchoLogyx Ltd_ | Former UI/UX Manager @ EchoLogyx | ScrewfixSpares
+
+> "Shoaib is a talented Software Engineer. His ability to develop to the highest standard to ensure that his tasks are always developed as specified are exceptional. Shoaib is a kind and friendly individual, and that makes him an excellent team player, who will always go that extra step in order to fulfil his work to the best of his potential."
+
+---
 
 # GitHub Stats
 
@@ -288,7 +323,7 @@ Dhaka, Bangladesh
 
 [![Connect on LinkedIn](https://img.shields.io/badge/Connect-LinkedIn-0A66C2?logo=linkedin&logoColor=white&style=for-the-badge)](https://linkedin.com/in/biggo29)
 
-> Building scalable platforms, leading teams, and delivering award-winning solutions.
+> 9+ years building scalable platforms, leading teams, and delivering award-winning solutions.  
 > Let’s connect for collaboration, mentoring, or tech discussions!
 
 ---
