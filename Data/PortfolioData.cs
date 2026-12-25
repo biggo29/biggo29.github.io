@@ -192,7 +192,7 @@ namespace biggo29.github.io.Data
                     "Collaborating with cross-functional teams (BA, QA, support) to deliver stable and high-quality releases",
                     "Utilizing AI-assisted development tools (GitHub Copilot, ChatGPT) to improve productivity and code quality"
                 },
-                Technologies = new() { "C#", "ASP.NET Core", "SharePoint Online", "SQL Server", "REST APIs", "GitHub Copilot" }
+                Technologies = new() { "C#", "ASP.NET Core", "SharePoint Online", "SQL Server", "REST APIs", "GitHub Copilot", "Azure Logic Apps", "Dynatrace", "Azure Application Insights", "ServiceNow" }
             },
             new ExperienceItem
             {
